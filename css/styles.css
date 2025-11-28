@@ -1,0 +1,20 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: bisque;
+    margin: 0;
+    padding: 0;
+}
+.cajaContactos {
+    background-color: brown;
+    border: 1px solid black;
+    height: 100vh;
+}
+
+.cajaChat {
+    background-color:lightsalmon;
+    border: 1px solid black;
+    height: 100vh;
+}
